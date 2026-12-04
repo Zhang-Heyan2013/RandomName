@@ -1,2 +1,3 @@
 #!/bin/sh
-python3 ./main.py
+cd "$(dirname "$0")" || exit 1
+python3 ./__main__.py

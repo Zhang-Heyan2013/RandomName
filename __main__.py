@@ -9,14 +9,13 @@ from mode.personinfo import PersonInfo
 
 #版本信息
 VERSION_INFO = {
-    "version": "1.2.0",
-    "update_date": "2026-8-22",
+    "version": "1.3.0",
+    "update_date": "2026-12-4",
     "update_info": [
-        "【修复】增加空数据库和行范围配置检查",
-        "【修复】增加动态权重的非负数和总和校验",
-        "【修复】修复配置文件JSON格式和缺少字段时的错误提示",
-        "【改进】完善未实现模式的敬请期待提示",
-        "【功能】添加macOS启动脚本"
+        "【功能】补全全部24种抽取模式",
+        "【功能】补全主菜单模式注册表",
+        "【改进】统一各平台启动脚本入口为__main__.py",
+        "【文档】同步更新README和模式说明"
         ],
     "other": "work in progress"
 }
