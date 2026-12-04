@@ -9,13 +9,15 @@ from mode.personinfo import PersonInfo
 
 #版本信息
 VERSION_INFO = {
-    "version": "1.3.0",
+    "version": "2.0.0",
     "update_date": "2026-12-4",
     "update_info": [
-        "【功能】补全全部24种抽取模式",
-        "【功能】补全主菜单模式注册表",
+        "【功能】补全全部24种抽取模式，含性别筛选、静态权重、动态权重及其组合",
+        "【功能】补全主菜单模式注册表，全部模式均可从菜单进入",
         "【改进】统一各平台启动脚本入口为__main__.py",
-        "【文档】同步更新README和模式说明"
+        "【改进】多人抽取采用无放回方式，同一轮不会重复",
+        "【文档】同步更新README和模式说明",
+        "【构建】新增.gitignore排除build、dist和.venv*"
         ],
     "other": "work in progress"
 }
